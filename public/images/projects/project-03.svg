@@ -1,0 +1,49 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#0B0B0E"/>
+  <defs>
+    <pattern id="grid-3" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#16161C" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#grid-3)"/>
+
+  <!-- Editorial notebook frame -->
+  <rect x="72" y="56" width="656" height="388" rx="10" fill="#0E0E12" stroke="#22222B" stroke-width="1.2"/>
+
+  <!-- Sidebar -->
+  <line x1="248" y1="56" x2="248" y2="444" stroke="#1F1F26" stroke-width="1"/>
+  <rect x="96" y="84" width="84" height="10" rx="2" fill="#363643"/>
+  <rect x="96" y="122" width="128" height="28" rx="4" fill="#D91636" fill-opacity="0.14" stroke="#D91636" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="110" y="133" width="84" height="6" rx="2" fill="#F4F4F6"/>
+  <rect x="96" y="164" width="128" height="24" rx="4" fill="#131319"/>
+  <rect x="110" y="173" width="72" height="6" rx="2" fill="#525260"/>
+  <rect x="96" y="200" width="128" height="24" rx="4" fill="#131319"/>
+  <rect x="110" y="209" width="92" height="6" rx="2" fill="#525260"/>
+  <rect x="96" y="236" width="128" height="24" rx="4" fill="#131319"/>
+  <rect x="110" y="245" width="64" height="6" rx="2" fill="#525260"/>
+
+  <!-- Command bar hint -->
+  <rect x="96" y="392" width="128" height="26" rx="4" fill="#14141A" stroke="#23232C" stroke-width="1"/>
+  <rect x="110" y="402" width="56" height="6" rx="2" fill="#4B4B5A"/>
+  <rect x="190" y="398" width="24" height="14" rx="3" fill="#23232C"/>
+
+  <!-- Document canvas -->
+  <rect x="292" y="90" width="14" height="14" rx="2" fill="#D91636"/>
+  <rect x="318" y="90" width="236" height="14" rx="3" fill="#F4F4F6" fill-opacity="0.9"/>
+  <rect x="292" y="126" width="380" height="8" rx="2" fill="#464654"/>
+  <rect x="292" y="146" width="340" height="8" rx="2" fill="#32323E"/>
+  <rect x="292" y="166" width="290" height="8" rx="2" fill="#32323E"/>
+
+  <!-- Code block inside note -->
+  <rect x="292" y="204" width="396" height="114" rx="6" fill="#121218" stroke="#1F1F26" stroke-width="1"/>
+  <rect x="314" y="226" width="140" height="7" rx="2" fill="#D91636" fill-opacity="0.85"/>
+  <rect x="314" y="248" width="260" height="7" rx="2" fill="#646470"/>
+  <rect x="314" y="270" width="210" height="7" rx="2" fill="#9C9CA8" fill-opacity="0.5"/>
+  <rect x="314" y="292" width="170" height="7" rx="2" fill="#646470"/>
+
+  <!-- Checklist items -->
+  <rect x="292" y="346" width="14" height="14" rx="3" fill="#D91636" fill-opacity="0.2" stroke="#D91636" stroke-width="1.2"/>
+  <rect x="318" y="349" width="220" height="8" rx="2" fill="#646470"/>
+  <rect x="292" y="376" width="14" height="14" rx="3" fill="#16161D" stroke="#2D2D38" stroke-width="1.2"/>
+  <rect x="318" y="379" width="180" height="8" rx="2" fill="#464654"/>
+</svg>
