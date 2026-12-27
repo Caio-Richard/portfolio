@@ -34,17 +34,23 @@ function PieceLabel({ tag, meta, locale }: PieceLabelProps) {
   );
 }
 
-export function Portfolio() {
-  const [locale, setLocale] = useState<Locale>("pt");
+interface PortfolioProps {
+  /** Idioma pedido no link (`?lang=en`). Vale mais que a preferência salva. */
+  linkLocale?: Locale;
+}
+
+export function Portfolio({ linkLocale }: PortfolioProps) {
+  const [locale, setLocale] = useState<Locale>(linkLocale ?? "pt");
 
   // Lido depois de montar, para o HTML do servidor e o do navegador coincidirem.
   useEffect(() => {
+    if (linkLocale) return;
     try {
       if (window.localStorage.getItem(LOCALE_STORAGE_KEY) === "en") setLocale("en");
     } catch {
       // Sem acesso ao armazenamento: fica em português.
     }
-  }, []);
+  }, [linkLocale]);
 
   useEffect(() => {
     document.documentElement.lang = locale === "pt" ? "pt-BR" : "en";
@@ -52,6 +58,8 @@ export function Portfolio() {
 
   const changeLocale = (next: Locale) => {
     setLocale(next);
+    // O endereço acompanha, para o link copiado abrir no mesmo idioma.
+    window.history.replaceState(null, "", `?lang=${next}${window.location.hash}`);
     try {
       window.localStorage.setItem(LOCALE_STORAGE_KEY, next);
     } catch {

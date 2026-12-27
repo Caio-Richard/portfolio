@@ -20,7 +20,11 @@ Acesse `http://localhost:3000`. Antes de publicar, rode `npm run typecheck` e `n
 - **Projetos pessoais:** `src/data/personal-projects.ts`
 - **Gráfico diário da Peça 2:** `src/data/daily-results.ts`
 - **Cores, papel e fio:** variáveis no começo de `src/app/globals.css`
-- **Imagem ao compartilhar o link:** `src/app/opengraph-image.jpg` (1200 × 630)
+- **Texto e imagem ao compartilhar o link:** `src/app/page.tsx` e `public/share-pt.jpg`, `public/share-en.jpg` (1200 × 630)
+
+## Link em inglês
+
+`/?lang=en` abre direto em inglês e `/?lang=pt` em português, mesmo que a pessoa tenha escolhido outro idioma antes.
 
 ## Créditos
 
