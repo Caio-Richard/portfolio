@@ -130,8 +130,8 @@ export const workProjects: WorkCaseStudy[] = [
       "en": "There was no way to tell what the assistant was solving or which fixes should come first."
     },
     "implementation": {
-      "pt": "Criei a coleta das conversas, os critérios de avaliação, uma nota de 0 a 10 e um relatório interativo com filtros por período e lista de prioridades. O acesso automático à plataforma usa um módulo feito por outra pessoa.",
-      "en": "I built the conversation collection, the evaluation criteria, a 0 to 10 score and an interactive report with period filters and a priority list. Automated platform access relies on a module written by someone else."
+      "pt": "Criei a coleta das conversas, os critérios de avaliação, uma nota de 0 a 10 e um relatório interativo com filtros por período e lista de prioridades.",
+      "en": "I built the conversation collection, the evaluation criteria, a 0 to 10 score and an interactive report with period filters and a priority list."
     },
     "currentState": {
       "pt": "748 atendimentos avaliados um a um, com cinco etapas de evolução comparadas.",
@@ -184,12 +184,12 @@ export const workProjects: WorkCaseStudy[] = [
       "en": "Other teams were about to start similar work and there was no ready-made playbook."
     },
     "implementation": {
-      "pt": "Montei um kit de implementação em três fases, com guias, automações, modelo de relatório e testes com dados fictícios, criei um repositório com controle de versão e treinei pessoas para aplicar o método.",
-      "en": "I built a three-phase rollout kit with guides, automations, a report template and tests with fictional data, set up a version-controlled repository and trained people to apply the method."
+      "pt": "Montei um kit de implementação em três fases, com guias, automações, modelo de relatório e testes com dados fictícios, criei um repositório no GitLab da empresa e treinei pessoas para aplicar o método. Apresentei o fluxo e os resultados a outras equipes, à diretoria e à presidência.",
+      "en": "I built a three-phase rollout kit with guides, automations, a report template and tests with fictional data, set up a repository on the company's GitLab and trained people to apply the method. I presented the workflow and results to other teams, the directors and the company president."
     },
     "currentState": {
-      "pt": "O método já está sendo passado a outras equipes, com mais expansão prevista para o próximo ano.",
-      "en": "The method is already being handed to other teams, with further rollout planned for next year."
+      "pt": "Cada apresentação termina com a discussão de como adotar o método: a própria equipe usando o kit, ou acompanhada por alguém que treinei. Já está sendo passado a outras equipes, com mais expansão prevista para o próximo ano.",
+      "en": "Each session ends by deciding how to adopt the method: the team runs the kit on its own, or with support from someone I trained. It is already being handed to other teams, with further rollout planned for next year."
     },
     "technicalNotes": [],
     "highlights": [
@@ -207,7 +207,7 @@ export const workProjects: WorkCaseStudy[] = [
     "stack": [
       "Documentation",
       "Automations",
-      "Version Control",
+      "GitLab",
       "Training"
     ]
   },
