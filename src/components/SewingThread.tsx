@@ -38,7 +38,7 @@ export function SewingThread() {
       threads.forEach((thread) => thread.setAttribute("d", d));
 
       const finished = count >= samples.length || count < 4;
-      needle.style.opacity = finished || reducedMotion.matches ? "0" : "1";
+      needle.style.opacity = finished ? "0" : "1";
       const tip = samples[count - 1];
       const tail = samples[Math.max(0, count - 6)];
       const angle = (Math.atan2(tip.y - tail.y, tip.x - tail.x) * 180) / Math.PI + 90;
@@ -48,14 +48,15 @@ export function SewingThread() {
     const target = () => {
       const last = samples[samples.length - 1].y + 1;
       const atEnd = window.scrollY + window.innerHeight >= page.offsetHeight - 80;
-      return reducedMotion.matches || atEnd
+      return atEnd
         ? last
         : Math.min(last, window.scrollY + window.innerHeight * NEEDLE_LINE);
     };
 
     const follow = () => {
       const distance = target() - current;
-      const settled = Math.abs(distance) < 0.5;
+      // Com animações reduzidas, a agulha segue a rolagem direto, sem deslizar depois dela.
+      const settled = reducedMotion.matches || Math.abs(distance) < 0.5;
       current += settled ? distance : distance * 0.16;
       draw();
       frame = settled ? 0 : requestAnimationFrame(follow);
