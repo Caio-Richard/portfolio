@@ -1,46 +1,35 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Jost } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-  display: "swap",
-});
+const jost = Jost({ variable: "--font-jost", subsets: ["latin"], display: "swap" });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-  display: "swap",
-});
+const title = "Caio Richard, IA e automação";
+const description =
+  "Agentes de IA e automações que não perdem o fio. Portfólio de Caio Richard, analista de IA e automação em Teresópolis, RJ.";
 
 export const metadata: Metadata = {
-  title: "Caio Richard — IA, Automação & RPA",
-  description:
-    "Portfólio de Caio Richard: Inteligência Artificial aplicada, agentes de IA, automação de processos (RPA) e pipelines de dados.",
+  metadataBase: new URL("https://caio-richard-portfolio.vercel.app"),
+  title,
+  description,
   openGraph: {
-    title: "Caio Richard — IA, Automação & RPA",
-    description:
-      "Projetos pessoais de IA e automação com código e deploy, além de arquiteturas e fluxos implementados em ambiente corporativo.",
+    title,
+    description,
+    url: "/",
+    siteName: "Caio Richard",
     type: "website",
     locale: "pt_BR",
     alternateLocale: ["en_US"],
   },
+  twitter: { card: "summary_large_image" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = { themeColor: "#143b3d", colorScheme: "dark" };
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="pt-BR"
-      className={`dark ${geistSans.variable} ${geistMono.variable}`}
-    >
-      <body className="antialiased bg-[var(--bg)] text-[var(--text)] selection:bg-[#D91636]/30 selection:text-[#F4F4F6]">
-        {children}
-      </body>
+    <html lang="pt-BR" className={jost.variable}>
+      <body>{children}</body>
     </html>
   );
 }
