@@ -32,8 +32,8 @@ const diagramSpecs: Record<DiagramVariant, DiagramSpec> = {
       en: "GOOGLE WORKSPACE STUDIO → DRIVE → CONFLUENCE CLOUD",
     },
     statusLabel: {
-      pt: "ROTINA DIÁRIA · 00:00",
-      en: "DAILY RUN · 00:00",
+      pt: "CONCLUÍDO · DEZ 2026",
+      en: "COMPLETED · DEC 2026",
     },
     nodes: [
       {
@@ -86,8 +86,8 @@ const diagramSpecs: Record<DiagramVariant, DiagramSpec> = {
       en: "Source-file-ID idempotency · Zero duplicates",
     },
     secondaryDetail: {
-      pt: "Evolução em andamento: eliminar etapa de e-mail e escalar para todas as linhas",
-      en: "In progress: removing email step and scaling across all product lines",
+      pt: "Substituído por um processo mais amplo",
+      en: "Replaced by a broader process",
     },
   },
 };

@@ -17,7 +17,9 @@ export function WorkCaseCard({ item, locale }: WorkCaseCardProps) {
   return (
     <article className="overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface)] transition-colors duration-300 hover:border-[var(--border-hover)]">
       {/* Full-width schematic diagram */}
-      <WorkDiagram variant={item.diagramVariant} locale={locale} />
+      {item.diagramVariant ? (
+        <WorkDiagram variant={item.diagramVariant} locale={locale} />
+      ) : null}
 
       {/* Meta & Highlights bar */}
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[var(--border)] bg-[#0B0B0F] px-6 py-3.5 sm:px-8">

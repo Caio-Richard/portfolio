@@ -21,7 +21,7 @@ export interface WorkCaseStudy {
   technicalNotes: LocalizedString[];
   highlights: WorkHighlight[];
   stack: string[];
-  diagramVariant: DiagramVariant;
+  diagramVariant?: DiagramVariant;
 }
 
 /**
@@ -29,16 +29,200 @@ export interface WorkCaseStudy {
  */
 export const workProjects: WorkCaseStudy[] = [
   {
+    "id": "ai-assistant-knowledge-base",
+    "index": "01",
+    "period": {
+      "pt": "Dez 2026",
+      "en": "Dec 2026"
+    },
+    "domain": {
+      "pt": "IA Aplicada & Base de Conhecimento",
+      "en": "Applied AI & Knowledge Base"
+    },
+    "status": {
+      "pt": "Em evolução",
+      "en": "Ongoing"
+    },
+    "title": {
+      "pt": "Base de conhecimento escrita para agentes de IA",
+      "en": "A knowledge base written for AI agents"
+    },
+    "summary": {
+      "pt": "Refiz a base de conhecimento de um assistente de IA de primeiro nível: entre os casos ao alcance dele, a resolução foi de 17% para 41% (estimativa).",
+      "en": "I rebuilt the knowledge base of a first-line AI assistant: among the cases within its reach, resolution went from 17% to 41% (estimate)."
+    },
+    "context": {
+      "pt": "A base tinha sido escrita para pessoas, não para um assistente de IA, e nos primeiros dias ele transferia a maioria dos clientes sem resolver.",
+      "en": "The base had been written for people, not for an AI assistant, and in its first days the assistant handed most customers over without solving their case."
+    },
+    "implementation": {
+      "pt": "Cruzei 410 artigos com o desempenho em atendimentos reais e criei um formato oculto ao cliente, escrito para instruir o agente de IA. Somei transcrições de vídeos, manuais técnicos e casos resolvidos, testei passos em ambiente de homologação e ajustei o comportamento do agente.",
+      "en": "I matched 410 articles against performance in real conversations and created a format hidden from customers, written to instruct the AI agent. I added video transcripts, technical manuals and solved cases, tested procedures in a staging environment and tuned the agent's behavior."
+    },
+    "currentState": {
+      "pt": "Os casos em que a base tinha a resposta foram de 35% para 69% (estimativa). No mesmo período a plataforma também mudou, então o ganho não vem só deste trabalho.",
+      "en": "Cases where the base held the answer went from 35% to 69% (estimate). The platform also changed in the same period, so the gain does not come from this work alone."
+    },
+    "technicalNotes": [],
+    "highlights": [
+      {
+        "label": {
+          "pt": "Resolução",
+          "en": "Resolution"
+        },
+        "value": {
+          "pt": "17% → 41% (est.)",
+          "en": "17% → 41% (est.)"
+        }
+      },
+      {
+        "label": {
+          "pt": "Formato novo",
+          "en": "New format"
+        },
+        "value": {
+          "pt": "~320 páginas",
+          "en": "~320 pages"
+        }
+      },
+      {
+        "label": {
+          "pt": "Só link",
+          "en": "Link-only replies"
+        },
+        "value": {
+          "pt": "14% → 0%",
+          "en": "14% → 0%"
+        }
+      }
+    ],
+    "stack": [
+      "Generative AI",
+      "AI Agents",
+      "Knowledge Base"
+    ]
+  },
+  {
+    "id": "ai-support-evaluation",
+    "index": "02",
+    "period": {
+      "pt": "Dez 2026",
+      "en": "Dec 2026"
+    },
+    "domain": {
+      "pt": "Análise de Dados & Avaliação de IA",
+      "en": "Data Analysis & AI Evaluation"
+    },
+    "status": {
+      "pt": "Entregue",
+      "en": "Delivered"
+    },
+    "title": {
+      "pt": "Medição da qualidade do atendimento por IA",
+      "en": "Measuring the quality of AI-handled support"
+    },
+    "summary": {
+      "pt": "Criei uma forma de saber o que o assistente resolve, onde erra e o que corrigir primeiro.",
+      "en": "I created a way to know what the assistant solves, where it fails and what to fix first."
+    },
+    "context": {
+      "pt": "Não havia como saber o que o assistente resolvia nem quais correções vinham primeiro.",
+      "en": "There was no way to tell what the assistant was solving or which fixes should come first."
+    },
+    "implementation": {
+      "pt": "Criei a coleta das conversas, os critérios de avaliação, uma nota de 0 a 10 e um relatório interativo com filtros por período e lista de prioridades. O acesso automático à plataforma usa um módulo feito por outra pessoa.",
+      "en": "I built the conversation collection, the evaluation criteria, a 0 to 10 score and an interactive report with period filters and a priority list. Automated platform access relies on a module written by someone else."
+    },
+    "currentState": {
+      "pt": "748 atendimentos avaliados um a um, com cinco etapas de evolução comparadas.",
+      "en": "748 conversations evaluated one by one, with five stages of progress compared."
+    },
+    "technicalNotes": [],
+    "highlights": [
+      {
+        "label": {
+          "pt": "Avaliados",
+          "en": "Evaluated"
+        },
+        "value": {
+          "pt": "748 atendimentos",
+          "en": "748 conversations"
+        }
+      }
+    ],
+    "stack": [
+      "AI Evaluation",
+      "Data Analysis",
+      "Interactive Report"
+    ]
+  },
+  {
+    "id": "knowledge-method-kit",
+    "index": "03",
+    "period": {
+      "pt": "Dez 2026",
+      "en": "Dec 2026"
+    },
+    "domain": {
+      "pt": "Gestão de Conhecimento",
+      "en": "Knowledge Management"
+    },
+    "status": {
+      "pt": "Em expansão",
+      "en": "Rolling out"
+    },
+    "title": {
+      "pt": "Método para levar a melhoria a outras equipes",
+      "en": "A method to bring the improvement to other teams"
+    },
+    "summary": {
+      "pt": "Transformei o trabalho em um kit que outras equipes podem seguir.",
+      "en": "I turned the work into a kit other teams can follow."
+    },
+    "context": {
+      "pt": "Outras equipes iam começar um trabalho parecido e não havia um roteiro pronto.",
+      "en": "Other teams were about to start similar work and there was no ready-made playbook."
+    },
+    "implementation": {
+      "pt": "Montei um kit de implementação em três fases, com guias, automações, modelo de relatório e testes com dados fictícios, criei um repositório com controle de versão e treinei pessoas para aplicar o método.",
+      "en": "I built a three-phase rollout kit with guides, automations, a report template and tests with fictional data, set up a version-controlled repository and trained people to apply the method."
+    },
+    "currentState": {
+      "pt": "O método já está sendo passado a outras equipes, com mais expansão prevista para o próximo ano.",
+      "en": "The method is already being handed to other teams, with further rollout planned for next year."
+    },
+    "technicalNotes": [],
+    "highlights": [
+      {
+        "label": {
+          "pt": "Apresentações",
+          "en": "Sessions"
+        },
+        "value": {
+          "pt": "6 (estimativa)",
+          "en": "6 (estimate)"
+        }
+      }
+    ],
+    "stack": [
+      "Documentation",
+      "Automations",
+      "Version Control",
+      "Training"
+    ]
+  },
+
+  {
     id: "support-knowledge-automation",
-    index: "01",
-    period: { pt: "2025 — Atual", en: "2025 — Present" },
+    index: "04",
+    period: { pt: "Out — Dez 2026", en: "Oct — Dec 2026" },
     domain: {
       pt: "Automação & Base de Conhecimento para IA",
       en: "Automation & AI Knowledge Base",
     },
     status: {
-      pt: "Em produção",
-      en: "In production",
+      pt: "Concluído",
+      en: "Completed",
     },
     title: {
       pt: "Pipeline automatizado de criação de artigos na base de conhecimento e IA",
@@ -57,8 +241,8 @@ export const workProjects: WorkCaseStudy[] = [
       en: "Built a two-stage pipeline: Google Workspace Studio detects tagged emails, mirrors their exact structure into a Google Doc in a dedicated Drive folder; then a daily 00:00 Confluence Cloud automation queries files from the last 24h, generates standardized pages with metadata (creation date, author, source file ID), and checks the file ID to block duplicates.",
     },
     currentState: {
-      pt: "Eliminou o backlog inicial de ~70 páginas em 1 único dia (todas validadas) e já soma mais de 120 artigos publicados automaticamente na rotina diária. Após cada execução, a supervisão recebe e-mail com horário e links diretos para revisão; uma nova versão em andamento vai eliminar a etapa de e-mail e expandir o fluxo para todas as linhas de produto.",
-      en: "Cleared the ~70-page backlog in 1 day (all validated) and has generated 120+ articles total in daily production. After each run, the supervisor receives an automated email with timestamp and direct page links for fast review; an ongoing iteration removes the email step and scales across all product lines.",
+      pt: "Eliminou o backlog inicial de ~70 páginas em 1 único dia (todas validadas). Depois foi substituída por um processo mais amplo de análise e criação de conteúdo com IA.",
+      en: "Cleared the ~70-page backlog in 1 day (all validated). It was later replaced by a broader AI-driven process for analysing and writing content.",
     },
     technicalNotes: [
       {
@@ -82,10 +266,6 @@ export const workProjects: WorkCaseStudy[] = [
       {
         label: { pt: "Backlog inicial", en: "Initial backlog" },
         value: { pt: "~70 páginas em 1 dia", en: "~70 pages in 1 day" },
-      },
-      {
-        label: { pt: "Em produção", en: "In production" },
-        value: { pt: "120+ artigos gerados", en: "120+ articles created" },
       },
       {
         label: { pt: "Ganho por item", en: "Time saved" },
