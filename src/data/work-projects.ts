@@ -22,6 +22,12 @@ export interface WorkCaseStudy {
   highlights: WorkHighlight[];
   stack: string[];
   diagramVariant?: DiagramVariant;
+  video?: {
+    src: string;
+    poster: string;
+    label: LocalizedString;
+    note: LocalizedString;
+  };
 }
 
 /**
@@ -30,6 +36,18 @@ export interface WorkCaseStudy {
 export const workProjects: WorkCaseStudy[] = [
   {
     "id": "ai-assistant-knowledge-base",
+    "video": {
+      "src": "/videos/o-fio-da-meada-720p.mp4",
+      "poster": "/videos/o-fio-da-meada-capa.jpg",
+      "label": {
+        "pt": "O fio da meada: vídeo de 75 segundos sobre como melhorei as respostas de uma IA de atendimento",
+        "en": "O fio da meada: a 75-second video, in Portuguese, on how I improved the answers of a support AI"
+      },
+      "note": {
+        "pt": "O vídeo mede a resolução sobre todos os casos (2% → 18%). O texto abaixo considera só os casos ao alcance do assistente (17% → 41%).",
+        "en": "The video (in Portuguese) measures resolution over all cases (2% → 18%). The text below counts only the cases within the assistant's reach (17% → 41%)."
+      }
+    },
     "index": "01",
     "period": {
       "pt": "Dez 2026",

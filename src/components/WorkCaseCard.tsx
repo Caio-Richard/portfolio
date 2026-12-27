@@ -16,6 +16,23 @@ export function WorkCaseCard({ item, locale }: WorkCaseCardProps) {
 
   return (
     <article className="overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface)] transition-colors duration-300 hover:border-[var(--border-hover)]">
+      {item.video ? (
+        <figure className="border-b border-[var(--border)]">
+          <video
+            className="aspect-video w-full bg-black"
+            src={item.video.src}
+            poster={item.video.poster}
+            aria-label={item.video.label[locale]}
+            controls
+            playsInline
+            preload="none"
+          />
+          <figcaption className="px-6 py-3 text-xs leading-relaxed text-[var(--text-muted)] sm:px-8">
+            {item.video.note[locale]}
+          </figcaption>
+        </figure>
+      ) : null}
+
       {/* Full-width schematic diagram */}
       {item.diagramVariant ? (
         <WorkDiagram variant={item.diagramVariant} locale={locale} />
