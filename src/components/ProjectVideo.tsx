@@ -20,8 +20,8 @@ export function ProjectVideo({ locale }: { locale: Locale }) {
       <div className="screen">
         <video
           ref={videoRef}
-          src="/videos/o-fio-da-meada-720p.mp4"
-          poster="/videos/o-fio-da-meada-capa.jpg"
+          src={content.video.src[locale]}
+          poster={content.video.poster[locale]}
           aria-label={content.video.label[locale]}
           controls={started}
           tabIndex={started ? 0 : -1}

@@ -126,14 +126,16 @@ export const content = {
     ],
   },
   video: {
+    src: { pt: "/videos/o-fio-da-meada-720p.mp4", en: "/videos/the-thread-en-720p.mp4" },
+    poster: { pt: "/videos/o-fio-da-meada-capa.jpg", en: "/videos/the-thread-en-cover.jpg" },
     play: { pt: "Assistir ao vídeo, 75 segundos", en: "Watch the video, 75 seconds" },
     label: {
       pt: "O fio da meada: como melhorei as respostas de uma IA de atendimento",
-      en: "O fio da meada: how I improved the answers of a support AI",
+      en: "Every conversation has a thread: how I improved the answers of a customer support AI",
     },
     note: {
       pt: "O fio da meada. O vídeo mede a resolução sobre todos os casos (2% → 18%). Os números acima contam só os casos ao alcance do assistente (17% → 41%).",
-      en: "“O fio da meada”, in Portuguese. The video measures resolution over all cases (2% → 18%). The figures above count only cases within the assistant's reach (17% → 41%).",
+      en: "Every conversation has a thread. The video measures resolution over all cases (2% → 18%). The figures above count only cases within the assistant's reach (17% → 41%).",
     },
   },
   evaluation: {

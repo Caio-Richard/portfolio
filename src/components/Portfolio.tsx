@@ -141,7 +141,8 @@ export function Portfolio({ linkLocale }: PortfolioProps) {
               <p className="fine">{knowledge.caveat[locale]}</p>
             </div>
           </div>
-          <ProjectVideo locale={locale} />
+          {/* A chave recomeça o vídeo quando o idioma muda, porque o arquivo é outro. */}
+          <ProjectVideo key={locale} locale={locale} />
         </section>
 
         <section className="wrap piece" data-knot="">
