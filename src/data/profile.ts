@@ -16,7 +16,7 @@ export const profile: Profile = {
   handle: "Caio-Richard",
   email: "caiorichard2004@gmail.com",
   githubUrl: "https://github.com/Caio-Richard",
-  linkedinUrl: "https://www.linkedin.com/in/caio-richard-125192204/",
+  linkedinUrl: "https://www.linkedin.com/in/caio-richard-ia/",
   role: {
     pt: "Analista de IA & Automação (RPA)",
     en: "AI & Automation Analyst (RPA)",
