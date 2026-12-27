@@ -994,6 +994,184 @@ figcaption {
   margin-top: 12px;
 }
 
+.cycle {
+  margin-top: 84px;
+}
+
+.cycle > h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.cycle > p {
+  color: var(--chalk-soft);
+  margin-top: 12px;
+  max-width: 66ch;
+}
+
+.loop {
+  margin-top: 62px;
+  position: relative;
+}
+
+.loop::before,
+.loop::after {
+  border-radius: 46px;
+  content: "";
+  pointer-events: none;
+  position: absolute;
+}
+
+.loop::before {
+  border: 6px solid var(--thread);
+  box-shadow:
+    0 1px 0 1px var(--thread-deep),
+    3px 11px 8px rgba(0, 0, 0, 0.2),
+    0 1px 0 1px var(--thread-deep) inset,
+    3px 9px 8px rgba(0, 0, 0, 0.18) inset;
+  inset: 0;
+}
+
+.loop::after {
+  border: 2px dashed var(--thread-light);
+  inset: 2px;
+}
+
+.loop ol {
+  counter-reset: step;
+  display: grid;
+  gap: 26px;
+  grid-template-columns: repeat(5, 1fr);
+  list-style: none;
+  padding: 0 36px 54px;
+}
+
+.loop li {
+  counter-increment: step;
+  position: relative;
+  z-index: 1;
+}
+
+.loop li::before {
+  background: var(--grain), var(--paper);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 4px var(--paper) inset,
+    0 0 0 5.5px var(--ink-seam) inset,
+    0 2px 0 var(--paper-edge),
+    0 8px 14px rgba(0, 0, 0, 0.4);
+  color: var(--ink);
+  content: counter(step);
+  display: grid;
+  font-size: 1.15rem;
+  font-weight: 700;
+  height: 48px;
+  margin: -21px 0 18px;
+  place-items: center;
+  width: 48px;
+}
+
+.loop h4 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.loop li p {
+  color: var(--chalk-soft);
+  font-size: 15.5px;
+  line-height: 1.45;
+  margin-top: 6px;
+}
+
+.loop-again {
+  background: var(--mat);
+  border: 1.5px dashed var(--seam);
+  border-radius: 99px;
+  bottom: 3px;
+  color: var(--chalk);
+  font-size: 14.5px;
+  left: 50%;
+  padding: 5px 18px;
+  position: absolute;
+  transform: translate(-50%, 50%);
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.care {
+  background:
+    repeating-linear-gradient(90deg, rgba(20, 33, 58, 0.022) 0 1px, transparent 1px 3px),
+    linear-gradient(100deg, #fbf9f3, #ece7da 45%, #fbf9f3 70%, #efeadf);
+  border-radius: 3px;
+  box-shadow: var(--paper-shadow);
+  color: var(--ink);
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 200px 1fr;
+  margin-top: 84px;
+  padding: 34px 52px;
+  position: relative;
+}
+
+.care::before,
+.care::after {
+  background: repeating-linear-gradient(var(--thread) 0 9px, transparent 9px 16px);
+  bottom: 12px;
+  content: "";
+  position: absolute;
+  top: 12px;
+  width: 3px;
+}
+
+.care::before {
+  left: 16px;
+}
+
+.care::after {
+  right: 16px;
+}
+
+.care h3 {
+  font-size: 1.5rem;
+}
+
+.care-head p {
+  color: var(--ink-soft);
+  font-size: 15.5px;
+  margin-top: 8px;
+}
+
+.care ul {
+  display: grid;
+  gap: 22px 36px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.care li {
+  align-items: start;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 38px 1fr;
+}
+
+.care li p {
+  font-size: 15.5px;
+  line-height: 1.42;
+}
+
+.care svg {
+  fill: none;
+  stroke: var(--ink);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.2;
+  width: 38px;
+}
+
+.care .care-solid {
+  fill: var(--ink);
+}
+
 /* Peça 3 */
 .pattern {
   display: grid;
@@ -1243,6 +1421,34 @@ footer {
     grid-template-columns: 1fr 1fr;
     row-gap: 30px;
   }
+
+  /* Na tela estreita, os passos descem pela borda esquerda da volta. */
+  .loop {
+    margin-left: 22px;
+  }
+
+  .loop ol {
+    gap: 26px;
+    grid-template-columns: 1fr;
+    padding: 40px 24px 50px 0;
+  }
+
+  .loop li {
+    min-height: 48px;
+    padding-left: 46px;
+  }
+
+  .loop li::before {
+    left: -21px;
+    margin: 0;
+    position: absolute;
+    top: 0;
+  }
+
+  .care {
+    gap: 26px;
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 600px) {
@@ -1334,6 +1540,19 @@ footer {
   .pattern {
     grid-template-columns: 1fr;
     row-gap: 24px;
+  }
+
+  .cycle,
+  .care {
+    margin-top: 64px;
+  }
+
+  .care {
+    padding: 30px 36px;
+  }
+
+  .care ul {
+    grid-template-columns: 1fr;
   }
 
   .cut,

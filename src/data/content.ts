@@ -177,6 +177,82 @@ export const content = {
       en: "Cases solved by the AI per day. Use the arrow keys to change the day.",
     },
   },
+  cycle: {
+    title: { pt: "Como a medição vira melhoria", en: "How measuring turns into improvement" },
+    intro: {
+      pt: "O mesmo ciclo se repete. No período do gráfico, os casos em que faltava instrução ou passo na base caíram de 28% para 10%, também pelo critério do relatório da equipe.",
+      en: "The same cycle repeats. In the period charted above, cases where the base lacked an instruction or a step fell from 28% to 10%, also by the criteria of the team's report.",
+    },
+    again: { pt: "e o ciclo recomeça", en: "and the cycle starts again" },
+    steps: [
+      {
+        name: { pt: "Coletar", en: "Collect" },
+        text: {
+          pt: "As conversas do dia entram na análise com os dados pessoais mascarados.",
+          en: "The day's conversations enter the analysis with personal data masked.",
+        },
+      },
+      {
+        name: { pt: "Avaliar", en: "Evaluate" },
+        text: {
+          pt: "A IA julga caso a caso, por critérios calibrados antes com uma pessoa.",
+          en: "The AI judges case by case, against criteria calibrated with a person first.",
+        },
+      },
+      {
+        name: { pt: "Priorizar", en: "Prioritize" },
+        text: {
+          pt: "O relatório mostra o que falhou, por quê e o que corrigir primeiro.",
+          en: "The report shows what failed, why, and what to fix first.",
+        },
+      },
+      {
+        name: { pt: "Corrigir", en: "Fix" },
+        text: {
+          pt: "Cada passo é conferido em ambiente de testes. O que não se confirma fica segurado.",
+          en: "Each step is checked in a test environment. Anything unconfirmed is held back.",
+        },
+      },
+      {
+        name: { pt: "Publicar", en: "Publish" },
+        text: {
+          pt: "Só com aprovação. Depois, um teste confirma se a IA encontra o conteúdo.",
+          en: "Only once approved. Then a test confirms the AI can find the content.",
+        },
+      },
+    ],
+  },
+  care: {
+    title: { pt: "Etiqueta de cuidados", en: "Care label" },
+    subtitle: { pt: "Como os dados são tratados", en: "How the data is handled" },
+    items: [
+      {
+        icon: "password",
+        text: { pt: "A IA não lê nem digita senhas.", en: "The AI never reads or types passwords." },
+      },
+      {
+        icon: "mask",
+        text: {
+          pt: "Dados pessoais mascarados. O relatório não leva nomes nem contatos.",
+          en: "Personal data is masked. The report carries no names or contact details.",
+        },
+      },
+      {
+        icon: "read",
+        text: {
+          pt: "Sistemas da empresa só para leitura, com poucas exceções combinadas.",
+          en: "Company systems are read-only, with a few agreed exceptions.",
+        },
+      },
+      {
+        icon: "approve",
+        text: {
+          pt: "Nada é publicado sem a aprovação de uma pessoa.",
+          en: "Nothing is published without a person's approval.",
+        },
+      },
+    ],
+  },
   kit: {
     tag: { pt: "Peça 3", en: "Piece 3" },
     meta: { pt: "Gestão de conhecimento, em expansão", en: "Knowledge management, rolling out" },

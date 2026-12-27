@@ -6,9 +6,11 @@ import type { Locale, LocalizedString } from "@/data/i18n";
 import { personalProjects } from "@/data/personal-projects";
 import { profile } from "@/data/profile";
 import { ArticleSwap } from "./ArticleSwap";
+import { CareLabel } from "./CareLabel";
 import { Contact } from "./Contact";
 import { CopyButton } from "./CopyButton";
 import { DailyChart } from "./DailyChart";
+import { MeasuringCycle } from "./MeasuringCycle";
 import { PluckThread } from "./PluckThread";
 import { ProjectVideo } from "./ProjectVideo";
 import { SewingThread } from "./SewingThread";
@@ -147,6 +149,8 @@ export function Portfolio() {
             ))}
           </div>
           <DailyChart locale={locale} />
+          <MeasuringCycle locale={locale} />
+          <CareLabel locale={locale} />
         </section>
 
         <section className="wrap piece" data-knot="">
